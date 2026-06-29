@@ -1,0 +1,131 @@
+/* ============================================================
+   Suivi Initiatives & Impact — Styles
+   ============================================================ */
+
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ---- Sidebar ------------------------------------------------ */
+[data-testid="stSidebar"] {
+    background-color: #1a2744;
+}
+[data-testid="stSidebar"] * {
+    color: #e8edf5 !important;
+}
+[data-testid="stSidebar"] .stRadio label {
+    color: #c5cfe0 !important;
+}
+
+/* ---- Cards KPI --------------------------------------------- */
+.kpi-section {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e0e4ea;
+    padding: 20px;
+    height: 100%;
+}
+.kpi-section-title {
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #1a2744;
+    margin-bottom: 4px;
+}
+.kpi-section-sub {
+    font-size: 0.78em;
+    color: #8a96a8;
+    margin-bottom: 14px;
+    font-style: italic;
+}
+.kpi-item {
+    display: flex;
+    align-items: center;
+    background: #fafbfc;
+    border: 1px solid #e8ecf0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+}
+.kpi-item-icon { font-size: 1.6em; margin-right: 12px; }
+.kpi-item-label { flex: 1; }
+.kpi-item-label strong { display: block; font-size: 0.92em; color: #2c3e50; }
+.kpi-item-label small  { color: #8a96a8; font-size: 0.76em; }
+.kpi-item-value {
+    background: #f0f3f7;
+    border: 1px solid #d8dde5;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #1a2744;
+    min-width: 48px;
+    text-align: center;
+}
+
+/* ---- Pipeline ---------------------------------------------- */
+.pipeline-wrap {
+    background: white;
+    border: 1px solid #e0e4ea;
+    border-radius: 10px;
+    padding: 0;
+    overflow: hidden;
+    margin: 18px 0;
+}
+.pipeline-labels {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.pipeline-label {
+    padding: 12px 20px;
+    font-weight: 700;
+    font-size: 0.95em;
+    text-align: center;
+    color: white;
+}
+.pipeline-values {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr;
+    align-items: center;
+    padding: 16px 24px;
+    background: white;
+}
+.pipeline-num {
+    text-align: center;
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #1a2744;
+}
+.pipeline-arrow {
+    color: #b0b8c8;
+    font-size: 1.4em;
+    padding: 0 12px;
+}
+
+/* ---- Archivés card ----------------------------------------- */
+.archive-card {
+    background: white;
+    border: 1px solid #e0e4ea;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-top: 4px;
+}
+.archive-item {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 1em;
+    color: #4a5568;
+}
+.archive-item span { margin-right: 10px; font-size: 1.5em; }
+
+/* ---- Badges phase ------------------------------------------ */
+.badge-nouvelle   { background:#e3f2fd; color:#1565c0; padding:3px 10px; border-radius:12px; font-size:0.76em; font-weight:700; }
+.badge-dev        { background:#fff8e1; color:#f57f17; padding:3px 10px; border-radius:12px; font-size:0.76em; font-weight:700; }
+.badge-accepte    { background:#e8f5e9; color:#2e7d32; padding:3px 10px; border-radius:12px; font-size:0.76em; font-weight:700; }
+.badge-archive    { background:#eceff1; color:#546e7a; padding:3px 10px; border-radius:12px; font-size:0.76em; font-weight:700; }
+
+/* ---- Bouton principal -------------------------------------- */
+.stButton > button {
+    border-radius: 6px;
+}
